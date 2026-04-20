@@ -1,0 +1,7 @@
+faiss-cpu
+sentence-transformers
+transformers<5
+accelerate
+sentencepiece
+gradio
+pandas
